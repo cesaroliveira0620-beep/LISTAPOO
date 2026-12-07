@@ -1,0 +1,13 @@
+﻿internal class MaiorDe2
+{
+    public double valor1;
+    public double valor2;
+
+    public double MaiorValor()
+    {
+        if (valor1 > valor2)
+            return valor1;
+        else
+            return valor2;
+    }
+}
